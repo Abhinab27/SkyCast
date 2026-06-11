@@ -1,0 +1,65 @@
+name: skycast
+description: "SkyCast - A simple and elegant weather forecast application. Features real-time weather data, hourly updates, and 5-day forecasts with a beginner-friendly implementation."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP and networking
+  http: ^1.1.0
+  dio: ^5.3.0
+
+  # State management
+  provider: ^6.0.0
+
+  # Local storage and persistence
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  shared_preferences: ^2.2.0
+
+  # Location services
+  geolocator: ^9.0.0
+  geocoding: ^2.1.0
+
+  # Date and time utilities
+  intl: ^0.19.0
+
+  # UI and animations
+  flutter_animate: ^4.2.0
+  shimmer: ^3.0.0
+  lottie: ^2.4.0
+
+  # Charts and graphs
+  fl_chart: ^0.65.0
+
+  # Connectivity
+  connectivity_plus: ^5.0.0
+
+  # Logging
+  logger: ^2.0.0
+
+  # Environment variables
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # - assets/images/
+    # - assets/icons/
+    # - assets/animations/
+    - .env
